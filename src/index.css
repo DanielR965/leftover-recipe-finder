@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🎚️ Custom range slider thumb */
+input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    height: 18px;
+    width: 18px;
+    background-color: #f97316; /* orange-500 */
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    cursor: grab;
+    transition: transform 0.2s ease;
+  }
+  input[type="range"]::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    background-color: #ea580c; /* orange-600 */
+  }
+  input[type="range"]::-moz-range-thumb {
+    appearance: none;
+    height: 18px;
+    width: 18px;
+    background-color: #f97316;
+    border-radius: 50%;
+    border: 2px solid white;
+    cursor: grab;
+    transition: transform 0.2s ease;
+  }
+  input[type="range"]::-moz-range-thumb:hover {
+    transform: scale(1.2);
+    background-color: #ea580c;
+  }
+  
